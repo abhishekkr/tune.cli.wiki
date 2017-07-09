@@ -1,3 +1,3 @@
 Welcome to the tune.cli wiki!
 
-* [Usage]
+* [Usage](https://github.com/abhishekkr/tune.cli/wiki/Usage)
